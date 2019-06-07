@@ -1,7 +1,20 @@
-## Optimization Tools
+# Optimization Tools
 
 This is a summary of the optimizations working in Locus/Ice.
 
+### Installation:
+
+* uiuc-compiler-opts (RoseUiuc):
+    1. Check the [installation process here](https://bitbucket.org/thiagotei/uiuc-compiler-opts/wiki/Home).
+    2. `export ICE_CMPOPTS_PATH=<path to uiuc-compiler-opts install dir>` in the same terminal where ICE is used.
+
+* [Pips](https://pips4u.org):
+    1. Download the installation script: `wget https://scm.cri.ensmp.fr/svn/nlpmake/trunk/makes/setup_pips.sh`
+    2. Give it permission to execute: `chmod +x setup_pips.sh`
+    3. Execute the installation script: `./setup_pips.sh --light --dynamic <path to pips installation>`
+    4. `source <path to pips installation>/pipsrc.sh` in the same terminal where ICE is used
+
+## How to use them in Locus file
 
 ### Pips
 
