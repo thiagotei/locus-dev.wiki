@@ -1,6 +1,6 @@
 ## Locus/ICE detailed description
 
-[Search Block](Search Block)
+[Locus Optimization File Syntax and Semantics](Locus)
 
 [Optimization Tools](Optimization Tools) 
 
