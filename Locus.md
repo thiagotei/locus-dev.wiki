@@ -1,6 +1,6 @@
 # Locus
 
-Locus is the language to orchestrate optimizations.
+Locus is the language for optimization spaces.
 
 ### Operation Type
 
