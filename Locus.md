@@ -1,6 +1,8 @@
 # Locus
 
-Locus is the language for optimization spaces.
+Locus is the language for optimization spaces.  
+If you like `vim`, use the syntax highlighting [from here](Locus highlight in VIM).
+
 
 ### Operation Type
 
