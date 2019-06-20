@@ -14,6 +14,16 @@ This is a summary of the optimizations working in Locus/Ice.
     3. Execute the installation script: `./setup_pips.sh --light --dynamic <path to pips installation>`
     4. `source <path to pips installation>/pipsrc.sh` in the same terminal where ICE is used
 
+### Compilation flags:
+
+The tools may require extra information to transform the code.
+For each file being optimized, a file with the same name but with extension `.dep` may 
+be used. 
+For instance, an include path can be passed as:
+`-I/path/to/some/includes`
+
+Sometimes, it is necessary the `.dep` files and to use `--preproc` flag when invoking ICE/Locus.
+
 ## How to use them in Locus file
 
 ### Pips
