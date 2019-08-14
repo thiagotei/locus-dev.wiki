@@ -76,16 +76,34 @@ When `measureorig` is `True`, the statements  {`run`,`build`}`orig` are evaluate
 depend on any search construct. During the search process, for each variant assessed the 
 {`run`, `build`}`cmd` are evaluated. Therefore, these may use search constructs.
 
+### Search Initial Configuration
+
+Initial configurations for the search can be determined by assigning values to each search variables.
+Paramater `--initseed` must also be used.
+This initial configuration is useful to guide the search as preliminary results have shown that 
+in searches whose initial variant is very slow the final result was much worse than
+in searches whose initial variant performed better. 
+
+The semantics are the following:
+
+* optional statements are assumed to be executed;
+* ranges of values have an extra parameter, namely *init*, to provide the value;
+* the first value of `enum` is used;
+* the first block of each OR block is used;
+* the first statement of each OR statement is used.
+
 ### CodeReg and OptSeq types/structures
 
 (Empty)
 
-### Functions and Search Variables
+### Built-in Functions and Search Variables
+
+The `init` values are optional.
 
 * enum: pick one element in a list, `enum(a,b,c)`.
-* poweroftwo: input is `start..end..step`. It will generate a list of a number between start and end that has apart in step.
-* integer: input is `start..end..step`. 
-* permutation: input is list or list variable, `permutation([1,2,3])`. It will generate all the permutations of the items in list.
+* poweroftwo: input is `start..end..step[, init=val]`. It will generate a list of a number between start and end that has apart in step.
+* integer: input is `start..end..step[, init=val]`. 
+* permutation: input is list or list variable, `permutation([1,2,3]\[, init=[3,2,1]\])`. It will generate all the permutations of the items in list.
 * seq: generate a sequence of numbers and return a `ListMaker`, input is `seq(min,max[,step])`. A list from min to max-1 will be generated.
 * len: gets the length of the list.
 * str: converts a variable to string. Usually used on `print`.
