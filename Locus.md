@@ -96,7 +96,7 @@ The semantics are the following:
 
 (Empty)
 
-### Built-in Functions and Search Variables
+### Search Variables
 
 The `init` values are optional.
 
@@ -104,9 +104,14 @@ The `init` values are optional.
 * poweroftwo: input is `start..end..step[, init=val]`. It will generate a list of a number between start and end that has apart in step.
 * integer: input is `start..end..step[, init=val]`. 
 * permutation: input is list or list variable, `permutation([1,2,3]\[, init=[3,2,1]\])`. It will generate all the permutations of the items in list.
+
+### Built-in Functions 
+
 * seq: generate a sequence of numbers and return a `ListMaker`, input is `seq(min,max[,step])`. A list from min to max-1 will be generated.
 * len: gets the length of the list.
 * str: converts a variable to string. Usually used on `print`.
+* int: converts a string variable string to base 10 number. Ex: `int("2048");`.
+* getenv: receives a string denoting the name of the environment variable and returns a string that denotes the value of the environment variable key if it exists otherwise returns `None`. Ex: `getenv("ICELOCUS_COMP");`. It is suggested to start all variables with `ICELOCUS_` as they are printed in the beginning of the system execution.
 * print: `print` the string in the stdout.
 
 ### Example
