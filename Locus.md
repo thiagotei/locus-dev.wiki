@@ -111,7 +111,7 @@ The `init` values are optional.
 * len: gets the length of the list.
 * str: converts a variable to string. Usually used on `print`.
 * int: converts a string variable string to base 10 number. Ex: `int("2048");`.
-* getenv: receives a string denoting the name of the environment variable and returns a string that denotes the value of the environment variable key if it exists otherwise returns `None`. Ex: `getenv("ICELOCUS_COMP");`. It is suggested to start all variables with `ICELOCUS_` as they are printed in the beginning of the system execution.
+* getenv: receives a string denoting the name of the environment variable and returns a string that denotes the value of the environment variable key if it exists otherwise returns `None`. Ex: `getenv("ICELOCUS_COMP");`. It is suggested to start all variables with `ICELOCUS_` as they are printed in the beginning of the system execution. For `bash`, make sure `export` is used to create the env var.
 * print: `print` the string in the stdout.
 
 ### Example
