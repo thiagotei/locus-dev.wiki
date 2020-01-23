@@ -107,7 +107,7 @@ The `init` values are optional.
 
 ### Built-in Functions 
 
-* seq: generate a sequence of numbers and return a `ListMaker`. A list from min to max-1 will be generated. 
+* seq: generate a sequence of numbers and return a `ListMaker`. A list from min to max-1 will be generated.  
 Syntax: `seq(min,max[,step])`. 
 * len: gets the length of the list.
 * str: converts a variable to string. Usually used on `print`.
