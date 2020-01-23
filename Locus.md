@@ -107,11 +107,19 @@ The `init` values are optional.
 
 ### Built-in Functions 
 
-* seq: generate a sequence of numbers and return a `ListMaker`, input is `seq(min,max[,step])`. A list from min to max-1 will be generated.
+* seq: generate a sequence of numbers and return a `ListMaker`. A list from min to max-1 will be generated. 
+Syntax: `seq(min,max[,step])`. 
 * len: gets the length of the list.
 * str: converts a variable to string. Usually used on `print`.
-* int: converts a string variable string to base 10 number. Ex: `int("2048");`.
-* getenv: receives a string denoting the name of the environment variable and returns a string that denotes the value of the environment variable key if it exists otherwise returns `None`. Ex: `getenv("ICELOCUS_COMP");`. For `bash`, make sure `export` is used to create the env var.
+* int: converts a string variable string to base 10 number.  
+Example: `int("2048");`
+* getenv: receives a string denoting the name of the environment variable and returns a string that denotes the value of the environment variable key if it exists otherwise returns the default value. For `bash`, make sure `export` is used to create the env var.  
+Syntax: `getenv(key, default=None)`  
+Examples:
+    * `getenv("ICELOCUS_COMP");` 
+    * `getenv("ICELOCUS_COMP", default="gcc");`
+    * `getenv("ICELOCUS_COMP", "gcc");`
+    * `getenv("ICELOCUS_DIM", default=16);` 
 * print: `print` the string in the stdout.
 
 ### Example
