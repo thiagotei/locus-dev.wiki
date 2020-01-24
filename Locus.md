@@ -110,8 +110,8 @@ The `init` values are optional.
 * seq: generate a sequence of numbers and return a `ListMaker`. A list from min to max-1 will be generated.  
 Syntax: `seq(min,max[,step])`. 
 * len: gets the length of the list.
-* str: converts a variable to string. Usually used on `print`.
-* int: converts a string variable string to base 10 number.  
+* str: converts a variable or number and returns string.
+* int: converts a string or number object and return base 10 number.  
 Example: `int("2048");`
 * getenv: receives a string denoting the name of the environment variable and returns a string that denotes the value of the environment variable key if it exists otherwise returns the default value. For `bash`, make sure `export` is used to create the env var.  
 Syntax: `getenv(key, default=None)`  
