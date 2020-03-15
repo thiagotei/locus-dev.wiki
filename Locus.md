@@ -101,8 +101,8 @@ The semantics are the following:
 The `init` values are optional.
 
 * enum: pick one element in a list, `enum(a,b,c)`.
-* poweroftwo: input is `start..end..step[, init=val]`. It will generate a list of a number between start and end that has apart in step.
-* integer: input is `start..end..step[, init=val]`. 
+* poweroftwo: input is `start .. end .. step[, init=val]`. It will generate a list of a number between start and end that has apart in step.
+* integer: input is `start .. end .. step[, init=val]`. 
 * permutation: input is list or list variable, `permutation([1,2,3]\[, init=[3,2,1]\])`. It will generate all the permutations of the items in list.
 
 ### Built-in Functions 
@@ -145,16 +145,16 @@ CodeReg matmul {
         perm = permutation([0,1,2], init=[0,2,1]);
         #RoseUiuc.Interchange(order="0,2,1");
         RoseUiuc.Interchange(order=perm);
-        tileI = poweroftwo(2..512, init=128); #128
-        tileK = poweroftwo(2..512, init=128); #128
-        tileJ = poweroftwo(2..512, init=256); #256
+        tileI = poweroftwo(2 .. 512, init=128); #128
+        tileK = poweroftwo(2 .. 512, init=128); #128
+        tileJ = poweroftwo(2 .. 512, init=256); #256
         Pips.Tiling(loop="0", factor=[tileI, tileK, tileJ]);
-        tileI_2 = poweroftwo(2..tileI);#8
-        tileK_2 = poweroftwo(2..tileK);#8
-        tileJ_2 = poweroftwo(2..tileJ);#128
+        tileI_2 = poweroftwo(2 .. tileI);#8
+        tileK_2 = poweroftwo(2 .. tileK);#8
+        tileJ_2 = poweroftwo(2 .. tileJ);#128
         Pips.Tiling(loop="0.0.0.0", factor=[tileI_2, tileK_2, tileJ_2]);
 #       Pips.HorizontalUnrolling(loop="0.0.0.0", factor=4);
-#       unrj = poweroftwo(2..32);
+#       unrj = poweroftwo(2 .. 32);
 #       *Pips.Unroll(loop="0.0.0.0.0.0", factor=unrj);
 #       OpenMP.OMPFor(loop="0.0",schedule="static", chunk=1, clauses="private(i,i_t,j,j_t)");
 #       { 
@@ -162,7 +162,7 @@ CodeReg matmul {
 #       } 
 #       OR {
                 sche = enum("static","dynamic");
-                chu = integer(1..32);
+                chu = integer(1 .. 32);
                 OpenMP.OMPFor(loop="0", schedule=sche, chunk=chu, clauses="private(i_t, k_t, j_t,i_t_t, k_t_t ,j_t_t, i, k,j)");
 #       }
 }
