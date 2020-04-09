@@ -121,6 +121,8 @@ Examples:
     * `getenv("ICELOCUS_COMP", "gcc");`
     * `getenv("ICELOCUS_DIM", default=16);` 
 * print: `print` the string in the stdout.
+* list: it can created by using `[]`.  
+Supports addition of elements (e.g., `l1 = []; l2 = l1 + [10,20]`).
 
 ### Example
 
