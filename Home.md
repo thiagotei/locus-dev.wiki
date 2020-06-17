@@ -1,5 +1,28 @@
 ## Locus/ICE detailed description
 
+### Locus programming language
+
 [Locus Optimization File Syntax and Semantics](Locus)
 
-[Optimization Tools](Optimization Tools)
+### Optimizations Tools
+
+[Tools](Optimization Tools)
+
+### Locus Database
+
+Locus now has database that includes searches, configurations, experiments, variants, environment variables
+for all the executions done on the same dir.
+The database is saved on `locus.db` directory.
+
+TODO:  
+
+* add code regions information to the database.
+* add UML representation.
+
+### Locus config file
+
+Locus accepts a `.locus.yaml` with execution arguments that can be used in the place of commnand-line 
+arguments. The extra ones are:  
+
+* `disregardenvvar`: the list of variables to not be consider searches saved in the database. Configurations executed in similar searches saved on database can be used as initial points of the future searches. Beside
+improving the search with better than random configurations, this strategy allows a fair comparison among some contexts. For instance, when comparing compilers it is necessary to make sure that the same configuration were tested with all of them. Otherwise, they are compared through the execution of different configurations.
