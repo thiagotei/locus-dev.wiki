@@ -14,6 +14,8 @@ Locus now has database that includes searches, configurations, experiments, vari
 for all the executions done on the same dir.
 The database is saved on `locus.db` directory.
 
+Each experiment now saves multiple timers on the database. It assumes data the first time is the metric to be used by another searches and to be select the best variant.
+
 TODO:  
 
 * add code regions information to the database.
