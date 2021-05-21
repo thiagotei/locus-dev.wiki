@@ -18,6 +18,7 @@ This is a summary of the optimizations working in Locus/Ice.
         1. `export PIPS_CPP="gcc -std=c99 -E -C -ffreestanding"`
         2. `export PIPS_CC="gcc -std=c99 -ffreestanding -c -o /dev/null"`
 
+    [Pips extra info](Pips extra)
 
 
 ### Compilation flags:
