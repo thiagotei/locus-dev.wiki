@@ -16,6 +16,9 @@ The database is saved on `locus.db` directory.
 
 Each experiment now saves multiple timers on the database. It assumes data the first time is the metric to be used by another searches and to be select the best variant.
 
+The results can be queried from the database based on the on Locus optimization file.
+Examples of the use of the database can be [found here](https://bitbucket.org/thiagotei/ice-experiments/src/master/chartscripts/).
+
 TODO:  
 
 * add code regions information to the database.
