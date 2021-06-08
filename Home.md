@@ -26,5 +26,5 @@ TODO:
 Locus accepts a `.locus.yaml` with execution arguments that can be used in the place of commnand-line 
 arguments. The extra ones are:  
 
-* `disregardenvvar`: the list of variables to not be consider searches saved in the database. Configurations executed in similar searches saved on database can be used as initial points of the future searches. Beside
+* `disregardenvvar`: requires `--dbseeds`. The list of variables to not be considered for searches saved in the database. Configurations executed in similar searches saved on database can be used as initial points of the future searches. Beside
 improving the search with better than random configurations, this strategy allows a fair comparison among some contexts. For instance, when comparing compilers it is necessary to make sure that the same configuration were tested with all of them. Otherwise, they are compared through the execution of different configurations.
