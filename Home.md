@@ -30,8 +30,6 @@ TODO:
 
 ### Locus config file
 
-Locus accepts a `.locus.yaml` with execution arguments that can be used in the place of command-line 
-arguments. The extra ones are:  
+Locus reads its arguments from command-line or from a file named `.locus.yaml`. Extra arguments accepted only in the `.locus.yaml` are:  
 
-* `disregardenvvar`: requires `--dbseeds`. The list of variables to not be considered for searches saved in the database. Configurations executed in similar searches saved on database can be used as initial points of the future searches. Beside
-improving the search with better than random configurations, this strategy allows a fair comparison among some contexts. For instance, when comparing compilers it is necessary to make sure that the same configuration were tested with all of them. Otherwise, they are compared through the execution of different configurations.
+* `disregardenvvar`: requires `--dbseeds`. The list of variables not to be considered for selecting searches saved in the database. Configurations executed in similar searches saved on a database can be used as initial points in subsequent searches. Besides improving the search with better than random initial configurations, this strategy allows a fair comparison among some contexts. For instance, when comparing compilers and carrying out an independent search with each compiler, there is no guarantee that these independent searches will evaluate the same variants. Thus, it is important to ensure that at least a subset of the best variants found on these separate searches is evaluated with all the compilers. Otherwise, the randomness of the search process may miss out on fast variants for some compilers and not for others.
