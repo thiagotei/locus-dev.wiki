@@ -15,7 +15,7 @@ Locus saves into a database information about each search, configuration, experi
 When the option `--dbseeds [n]` is used, the system fetches from the database the `n` fastest variants found in searches that used the same Locus optimization file as the one in the current search.
 The fetched `n` variants are used as initial seeds by the search methods. They are evaluated before the search starts and may provide relevant information to guide the black-box optimization algorithms, especially in large, high-dimensional spaces.
 Each variant may execute multiple times, and we refer to these executions as experiments.
-Each experiment may save multiple metrics (e.g., timers) into the database. The system uses the 'first' metric of the database table to select the `n` fastest variants for subsequent searches.
+Each experiment may save multiple metrics (e.g., timers) into the database. The system uses the 'first' metric of each experiment to select the `n` fastest variants for subsequent searches.
 
 Environment variables used in the Locus optimizations file (e.g., `cc=getenv("ICELOCUS_CC")`) are saved in the database and may be used to characterize different searches (e.g., by a compiler, input dimensions, or flags). 
 
