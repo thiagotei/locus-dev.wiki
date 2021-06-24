@@ -20,7 +20,7 @@ Each experiment may save multiple metrics (e.g., timers) into the database. The 
 Environment variables used in the Locus optimizations file (e.g., `cc=getenv("ICELOCUS_CC")`) are saved in the database and may be used to characterize different searches (e.g., by a compiler, input dimensions, or flags). 
 
 The hash of the Locus optimization file is part of the search record in the database.
-Queries using the Locus optimization file fetch from the database results from all searches that used that same optimization file.
+Queries using the Locus optimization file as argument fetch from the database results from all searches that used that same optimization file.
 Examples of the use of the database can be [found here](https://bitbucket.org/thiagotei/ice-experiments/src/master/chartscripts/).
 
 TODO:  
