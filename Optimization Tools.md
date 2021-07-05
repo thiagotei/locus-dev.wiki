@@ -13,10 +13,13 @@ This is a summary of the optimizations working in Locus/Ice.
     2. Download the installation script: `wget https://scm.cri.ensmp.fr/svn/nlpmake/trunk/makes/setup_pips.sh`
     2. Give it permission to execute: `chmod +x setup_pips.sh`
     3. Execute the installation script: `./setup_pips.sh --light --dynamic <path to pips installation>`
+        1. If you have compilation errors try setting the following before build:
+            * `export PIPS_CPP="gcc -std=c99 -E -C -ffreestanding"`
+            * `export PIPS_CC="gcc -std=c99 -ffreestanding -c -o /dev/null"`
     4. `source <path to pips installation>/pipsrc.sh` in the same terminal where ICE is used
     5. If using gcc 7 or 8 the following flags are required:
-        1. `export PIPS_CPP="gcc -std=c99 -E -C -ffreestanding"`
-        2. `export PIPS_CC="gcc -std=c99 -ffreestanding -c -o /dev/null"`
+        * `export PIPS_CPP="gcc -std=c99 -E -C -ffreestanding"`
+        * `export PIPS_CC="gcc -std=c99 -ffreestanding -c -o /dev/null"`
 
     [Pips extra info](Pips extra)
 
