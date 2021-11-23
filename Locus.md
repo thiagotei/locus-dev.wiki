@@ -90,7 +90,7 @@ The semantics are the following:
 * ranges of values have an extra parameter, namely *init*, to provide the value;
 * the first value of `enum` is used;
 * the first block of each OR block is used;
-* the first statement of each OR statement is used.
+* the first statement of each OR statement is u sed.
 
 ### CodeReg and OptSeq types/structures
 
@@ -128,8 +128,8 @@ Supports addition of elements (e.g., `l1 = []; l2 = l1 + [10,20]`).
 
 Locus saves information in 2 directions:
 
-* the database with all the information about the empirical search is stored in `./locus.db/<hostname>.db`.
-* information and files about each Locus execution are by default saved in `.locus/run-**********`.
+* `./locus.db/<hostname>.db`: contains the database with all the information about the empirical search.
+* `.locus/run-**********`: default directory created to save information and files about each Locus execution; can be customized by environmental variable (see below). 
 
 Environment Variables:
 
