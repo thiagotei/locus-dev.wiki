@@ -129,7 +129,7 @@ Supports addition of elements (e.g., `l1 = []; l2 = l1 + [10,20]`).
 Locus saves information in 2 directions:
 
 * `./locus.db/<hostname>.db`: contains the database with all the information about the empirical search.
-* `.locus/run-**********`: default directory created to save information and files about each Locus execution; can be customized by environmental variable (see below). 
+* `.locus/run-**********`: default directory created to save information and files (e.g., Locus program to generate the best variant) of each Locus execution; can be customized by environmental variable (see below). 
 
 Environment Variables:
 
