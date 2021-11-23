@@ -124,6 +124,17 @@ Examples:
 * list: it can created by using `[]`.  
 Supports addition of elements (e.g., `l1 = []; l2 = l1 + [10,20]`).
 
+### Environment Variables and Directories
+
+Locus saves information in 2 directions:
+
+* the database with all the information about the empirical search is stored in `./locus.db/<hostname>.db`.
+* information and files about each Locus execution are by default saved in `.locus/run-**********`.
+
+Environment Variables:
+
+* `ICELOCUS_RUNDIRPATH`: user defined path where Locus saves information about the Locus execution.
+
 ### Example
 
 ```
