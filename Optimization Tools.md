@@ -107,7 +107,7 @@ Interchange the loop nest by a *order* (str or list) given.
 Input source code language: C.
 
 * OMPFor:
-   Parameters: *loop* (str as hierarchical indexing), *clauses* (str).
+   Parameters: *loop* (str as ***hierarchical indexing***), *clauses* (str).
 
      Replaces the code region annotation is replaced by the `omp parallel for` if the loop is "0". Otherwise, (only cparser) the openmp annotation is added to the top of the loop and code region annotation is left. If the the code region annotation is replaced this should be the last optimization invoked on the optimization file, because the parser won't know after the code region annotation is replaced where the code region starts and ends.
 
@@ -115,10 +115,56 @@ Input source code language: C.
 
      Example:
 
-        OpenMP.OMPFor(loop="0", clauses="private(i_t, k_t, j_t,i_t_t, k_t_t ,j_t_t, i, k,j)");
+        OpenMP.OMPFor(loop="0", schedule="dynamic|static", chunk=8, clauses="private(i_t, k_t)");
 
 * OMPParallel:
   Defines a parallel region. NOT TESTED.
+
+* OMPTarget:
+   Parameters: *loop* (str as ***hierarchical indexing***), *clauses* (str).
+
+     In similar fashion to OMPFor, it replaces the code region annotation or adds `omp target teams distribute parallel for` to a loop.
+
+     Parsers: cparser and regex (only replacing).
+
+     Example:
+
+        OpenMP.OMPTarget(loop="0.0.0");
+
+* OMPFullUnroll:
+   Parameters: *loop* (str as ***hierarchical indexing***), *clauses* (str).
+
+     In similar fashion to OMPFor, it replaces the code region annotation or adds `omp unroll full` to a loop.
+
+     Parsers: cparser and regex (only replacing).
+
+     Example:
+
+        OpenMP.OMPFullUnroll(loop="0.0.0");
+
+* OMPUnroll:
+   Parameters: *loop* (str as ***hierarchical indexing***), *clauses* (str).
+
+     In similar fashion to OMPFor, it replaces the code region annotation or adds `omp unroll <factor>` to a loop.
+
+     Parsers: cparser and regex (only replacing).
+
+     Example:
+
+        OpenMP.OMPUnroll(loop="0.0.0", clauses="16");
+
+* OMPLoopCollapse:
+   Parameters: *loop* (str as ***hierarchical indexing***), *clauses* (str).
+
+     In similar fashion to OMPFor, it replaces the code region annotation or adds `omp loop collapse` to a loop.
+
+     Parsers: cparser and regex (only replacing).
+
+     Example:
+
+        OpenMP.OMPLoopCollapse(loop="0.0.0");
+
+
 
 ### Moya
 
