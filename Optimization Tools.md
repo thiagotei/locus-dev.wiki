@@ -106,7 +106,7 @@ Interchange the loop nest by a *order* (str or list) given.
 
 Input source code language: C.
 
-* OMPFor:
+* OMPParFor:
    Parameters: *loop* (str as ***hierarchical indexing***), *clauses* (str).
 
      Replaces the code region annotation is replaced by the `omp parallel for` if the loop is "0". Otherwise, (only cparser) the openmp annotation is added to the top of the loop and code region annotation is left. If the the code region annotation is replaced this should be the last optimization invoked on the optimization file, because the parser won't know after the code region annotation is replaced where the code region starts and ends.
