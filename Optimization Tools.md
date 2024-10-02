@@ -115,7 +115,7 @@ Input source code language: C.
 
      Example:
 
-        OpenMP.OMPFor(loop="0", schedule="dynamic|static", chunk=8, clauses="private(i_t, k_t)");
+        OpenMP.OMPParFor(loop="0", schedule="dynamic|static", chunk=8, clauses="private(i_t, k_t)");
 
 * OMPParallel:
   Defines a parallel region. NOT TESTED.
@@ -123,7 +123,7 @@ Input source code language: C.
 * OMPTarget:
    Parameters: *loop* (str as ***hierarchical indexing***), *clauses* (str).
 
-     In similar fashion to OMPFor, it replaces the code region annotation or adds `omp target teams distribute parallel for` to a loop.
+     In similar fashion to OMPParFor, it replaces the code region annotation or adds `omp target teams distribute parallel for` to a loop.
 
      Parsers: cparser and regex (only replacing).
 
@@ -134,7 +134,7 @@ Input source code language: C.
 * OMPFullUnroll:
    Parameters: *loop* (str as ***hierarchical indexing***), *clauses* (str).
 
-     In similar fashion to OMPFor, it replaces the code region annotation or adds `omp unroll full` to a loop.
+     In similar fashion to OMPParFor, it replaces the code region annotation or adds `omp unroll full` to a loop.
 
      Parsers: cparser and regex (only replacing).
 
@@ -145,7 +145,7 @@ Input source code language: C.
 * OMPUnroll:
    Parameters: *loop* (str as ***hierarchical indexing***), *clauses* (str).
 
-     In similar fashion to OMPFor, it replaces the code region annotation or adds `omp unroll <factor>` to a loop.
+     In similar fashion to OMPParFor, it replaces the code region annotation or adds `omp unroll <factor>` to a loop.
 
      Parsers: cparser and regex (only replacing).
 
@@ -156,7 +156,7 @@ Input source code language: C.
 * OMPLoopCollapse:
    Parameters: *loop* (str as ***hierarchical indexing***), *clauses* (str).
 
-     In similar fashion to OMPFor, it replaces the code region annotation or adds `omp loop collapse` to a loop.
+     In similar fashion to OMPParFor, it replaces the code region annotation or adds `omp loop collapse` to a loop.
 
      Parsers: cparser and regex (only replacing).
 
