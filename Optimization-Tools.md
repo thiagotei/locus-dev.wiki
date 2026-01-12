@@ -1,6 +1,4 @@
-# Optimization Tools
-
-This is a summary of the optimizations working in Locus/Ice.
+This is a summary of the optimizations working in Locus.
 
 ### Installation:
 
