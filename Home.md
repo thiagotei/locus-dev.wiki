@@ -21,7 +21,7 @@ Environment variables used in the Locus optimizations file (e.g., `cc=getenv("IC
 
 The hash of the Locus optimization file is part of the search record in the database.
 Queries using the Locus optimization file as argument fetch from the database results from all searches that used that same optimization file.
-Examples of the use of the database can be [found here](https://bitbucket.org/thiagotei/ice-experiments/src/master/chartscripts/).
+Examples of the use of the database can be [found here](https://github.com/thiagotei/locus-experiments/tree/master/chartscripts).
 
 TODO:  
 
