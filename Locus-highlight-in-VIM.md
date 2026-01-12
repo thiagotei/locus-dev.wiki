@@ -1,5 +1,3 @@
-## Locus highlight in VIM
-
 Add the following line to the `~/.vimrc` file:
 
 ```
