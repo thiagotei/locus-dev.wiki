@@ -1,8 +1,7 @@
-Locus is the language for optimization spaces.  
-If you like `vim`, use the syntax highlighting [from here](Locus highlight in VIM).
-
-
 ### Introduction
+
+Locus is the language for optimization spaces.  
+If you like `vim`, use the syntax highlighting [from here](Locus-highlight-in-VIM).
 
 Locus is a dynamically typed language.
 All the statements need to end with a semi-colong (`;`).
