@@ -1,4 +1,4 @@
-## Locus/ICE detailed description
+
 
 ### Locus programming language
 
