@@ -6,7 +6,7 @@
 
 ### Optimizations Tools
 
-[Tools](Optimization Tools)
+[Tools](Optimization-Tools)
 
 ### Locus Database
 
